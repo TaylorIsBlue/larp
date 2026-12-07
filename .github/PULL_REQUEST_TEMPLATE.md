@@ -1,8 +1,11 @@
-## Summary
-<!-- Briefly explain what this PR fixes or improves and link any related issue(s), e.g. Fixes #123 -->
+## Purpose & Benefit
+<!-- What problem does this solve for larp, who encounters it, and what improves? Link related issues. -->
 
-## Root Cause / Motivation
-<!-- For bug fixes: what exact code path, D3D12/Vulkan spec rule, or driver behavior caused the bug? -->
+## Reproduction Steps / Use Case
+<!-- Bug fix: give the affected build, relevant settings or inputs, exact steps, actual and expected behavior, and root cause (what exact code path, D3D12/Vulkan spec rule, or driver behavior caused the bug?). For other changes, describe the concrete scenario that needs this today. -->
+
+## Scope & Build Impact
+<!-- Why is this the smallest practical change? Justify added code or dependencies, build time, and maintenance cost. If there is no build impact, explain why. -->
 
 ## Shader / Pipeline Cache Impact
 <!-- Check ONE — required for release milestone batching -->
@@ -21,7 +24,7 @@
 - [ ] Linux / Proton-specific (gated behind `on_wine()` or `linux/` scripts)
 
 ## Testing & Verification
-<!-- Be honest about what you actually ran — do not check boxes you deferred to CI -->
+<!-- Be honest about what you actually ran — do not check boxes you deferred to CI. Give commands and results. For a bug fix, rerun the same steps and report the outcome and related regression checks. Identify any checks or hardware coverage still outstanding. -->
 - [ ] New regression / unit test added covering the fixed edge case or invariant
 - [ ] `cargo test --workspace` passes (`0` failed)
 - [ ] `cargo check --workspace --features diagnostics` passes
